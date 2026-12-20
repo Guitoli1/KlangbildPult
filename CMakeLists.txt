@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(KlangbildPult VERSION 1.0.0)
+project(KlangbildPult VERSION 1.1.0)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -30,6 +30,7 @@ juce_add_plugin(KlangbildPult
     PLUGIN_CODE Kbpu
     FORMATS ${KB_FORMATS}
     PRODUCT_NAME "Klangbild Pult"
+    PLUGIN_NAME "KB Pult"
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
     NEEDS_MIDI_OUTPUT FALSE
